@@ -2,8 +2,8 @@
   "title": "Fault-tolerant quantum computation on a line from one fixed translation-invariant rule",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.1.0",
-  "publication_date": "2026-11-22",
+  "version": "1.2.0",
+  "publication_date": "2026-12-03",
   "creators": [
     {
       "name": "Douglas, Seth",
@@ -14,7 +14,7 @@
       "orcid": "0009-0005-6534-1118"
     }
   ],
-  "description": "One fixed finite-range, translation-invariant, time-periodic quantum circuit on a one-dimensional ring samples the computational-basis output of any width-n, depth-D Toffoli/Hadamard circuit on the all-zero input within total variation error ε. The ring size and number of periods are at most A(n+D+log₂(1/ε))^A for a fixed A, and the per-site register is fixed. The polynomial-time computable product preparation puts the program in classical basis registers and initializes all quantum registers to zero; a deterministic polynomial-time classical decoder uses only n, D and a sufficient integer precision request. Independent wire depolarization or whole-site replacement acts after every elementary layer, including on classical control, below a fixed positive threshold. Theorem D extends the accuracy and polynomial resource bounds to sufficiently small general local fault-path noise, including coherent errors and correlated bath interactions satisfying a fault-path superset bound. Its threshold is positive but astronomically small. The proof combines exact recovery on certified supports, multiscale dense-witness counting for overlapping long tests, and the established fault-path superset method. Noiseless recursive encoding and recovery give the corresponding reference-entangled input/output guarantee. An elementary register-bank corollary replaces the periodic word by one fixed channel at every step, preserves noise after every original layer, and stores a reference-entangled qubit with fidelity at least 15/16 through a horizon linear in ring size. Its ideal onsite bank shift is a noiseless timing structure; noise within a decomposition of that shift and times beyond the horizon are not covered. The construction follows the one-dimensional route proposed by Dünnweber, Styliaris and Trivedi for their two-dimensional construction, which already treats general local fault-path noise with polylogarithmic overhead. Our overhead is polynomial, with very large constants and an initialized synchronous hierarchy.",
+  "description": "One fixed finite-range, translation-invariant, time-periodic quantum circuit on a one-dimensional ring samples the computational-basis output of any width-n, depth-D Toffoli/Hadamard circuit on the all-zero input within total variation error ε. The ring size and number of periods are at most A(n+D+log₂(1/ε))^A for a fixed A, and the per-site register is fixed. A polynomial-time computable product preparation puts the program in classical basis registers and initializes all quantum registers to zero; a deterministic polynomial-time classical decoder uses only n, D and a sufficient integer precision request. Independent wire depolarization or whole-site replacement acts after every elementary layer, including on classical control, below a fixed positive threshold. Theorem D extends the accuracy and polynomial resource bounds to sufficiently small general local fault-path noise, including coherent errors and correlated bath interactions satisfying a fault-path superset bound. Its threshold is positive but astronomically small. The proof combines exact recovery on certified supports, multiscale dense-witness counting for overlapping long tests, and the fault-path superset method. Noiseless recursive encoding and recovery give a reference-entangled input/output guarantee. A register-bank corollary replaces the periodic word by one fixed channel at every step, preserves noise after every original layer, and stores a reference-entangled qubit with fidelity at least 15/16 through a horizon linear in ring size, with the onsite bank shift treated as an ideal, noiseless timing structure. We follow the one-dimensional route proposed by Dünnweber, Styliaris and Trivedi for their two-dimensional construction, which already treats general local fault-path noise with polylogarithmic overhead. Our overhead is polynomial, with very large constants and an initialized synchronous hierarchy.",
   "keywords": [
     "quantum fault tolerance",
     "translation-invariant quantum circuits",
@@ -27,5 +27,27 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "notes": "Preprint. Version 1.1.0. Not formalized in Lean. Text: CC BY 4.0."
+  "notes": "Preprint. Version 1.2.0 adds the finite-machine supplement (supplement/). Not formalized in Lean. Text: CC BY 4.0. Supplement programs: MIT or Apache 2.0.\nPrevious version: 1.1.0 (10.5281/zenodo.24453268).",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24453268",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/Apsiape/fault-tolerant-quantum-computation-on-a-line/tree/v1.2.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24431439",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24775399",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
 }
